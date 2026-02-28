@@ -9,7 +9,7 @@ import Testimonials from "./components/Testimonials";
 import FinalCTA from "./components/FinalCTA";
 import ContactForm from "./components/ContactForm";
 import Footer from "./components/Footer";
-
+import VisualShowcase from "./components/VisualShowcase";
 function App() {
   return (
     <div className="scroll-smooth">
@@ -18,6 +18,7 @@ function App() {
       <TrustBar />
       <ProblemSection />
       <FrameworkSection />
+      <VisualShowcase />
       <CaseStudies />
       <WhyChooseUs />
       <Testimonials />

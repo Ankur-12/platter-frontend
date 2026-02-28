@@ -2,10 +2,30 @@
 @tailwind components;
 @tailwind utilities;
 
+
+
+@font-face {
+  font-family: "MyriadPro";
+  src: url("./assets/fonts/MYRIADPRO-REGULAR.otf") format("opentype");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "MyriadPro";
+  src: url("./assets/fonts/MYRIADPRO-SEMIBOLD.otf") format("opentype");
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: "MyriadPro";
+  src: url("./assets/fonts/MYRIADPRO-BOLD.otf") format("opentype");
+  font-weight: 700;
+}
+
 html {
   scroll-behavior: smooth;
 }
 
 body {
-  @apply bg-cream text-primaryDark font-sans;
+  font-family: "MyriadPro", sans-serif;
 }
