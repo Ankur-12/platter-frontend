@@ -6,7 +6,7 @@ function Founder() {
 
         {/* Founder Image */}
         <img
-          src="https://images.unsplash.com/photo-1607746882042-944635dfe10e"
+        //   src="https://images.unsplash.com/photo-1607746882042-944635dfe10e"
           alt="Keshav Arora"
           className="rounded-xl shadow-lg w-full h-[420px] object-cover"
         />
