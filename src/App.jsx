@@ -1,51 +1,24 @@
-import Navbar from "./components/Navbar";
-import Hero from "./components/Hero";
-import TrustBar from "./components/TrustBar";
-import ProblemSection from "./components/ProblemSection";
-import FrameworkSection from "./components/FrameworkSection";
-import VisualShowcase from "./components/VisualShowcase";
-import CaseStudies from "./components/CaseStudies";
-import WhyChooseUs from "./components/WhyChooseUs";
-import Testimonials from "./components/Testimonials";
-import FinalCTA from "./components/FinalCTA";
-import ContactForm from "./components/ContactForm";
-import Footer from "./components/Footer";
-import WhatsappButton from "./components/WhatsappButton";
-import Founder from "./components/Founder";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+
+import HomeMain from "./pages/HomeMain";
+import HomeAlt from "./pages/HomeAlt";
 
 function App() {
   return (
-    <div className="scroll-smooth">
+    <BrowserRouter>
 
-      <Navbar />
+      <Routes>
 
-      <Hero />
+        {/* FIRST UI */}
+        <Route path="/" element={<HomeMain />} />
+        <Route path="/ui1" element={<HomeMain />} />
 
-      <TrustBar />
+        {/* SECOND UI */}
+        <Route path="/ui2" element={<HomeAlt />} />
 
-      <ProblemSection />
+      </Routes>
 
-      <FrameworkSection />
-
-      <VisualShowcase />
-
-      <CaseStudies />
-
-      <Founder />
-
-      <WhyChooseUs />
-
-      <Testimonials />
-
-      <FinalCTA />
-
-      <ContactForm />
-
-      <Footer />
-
-      <WhatsappButton />
-
-    </div>
+    </BrowserRouter>
   );
 }
 
