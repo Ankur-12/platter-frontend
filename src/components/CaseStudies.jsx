@@ -14,8 +14,7 @@ function CaseStudies() {
         <div className="mt-20 grid md:grid-cols-2 lg:grid-cols-3 gap-10 text-left">
 
           {/* Card 1 */}
-          <div className="bg-white rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transform transition duration-300 overflow-hidden">
-            <img
+<div className="bg-white rounded-2xl shadow-lg hover:-translate-y-2 hover:shadow-xl transition duration-300 overflow-hidden">            <img
               src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5"
               alt="Premium fine dining restaurant interior layout"
               className="h-52 w-full object-cover"
