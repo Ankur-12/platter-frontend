@@ -8,7 +8,7 @@ function Testimonials() {
         </h2>
 
         <p className="mt-6 text-gray-600 max-w-2xl mx-auto leading-relaxed">
-          Restaurateurs and hospitality investors trust Platter.in
+          Restaurateurs and hospitality investors trust ThePlatter.in
           to architect profitable and scalable ventures.
         </p>
 
@@ -16,7 +16,7 @@ function Testimonials() {
 
           <div className="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transform transition duration-300">
             <p className="text-gray-700 leading-relaxed">
-              “Platter.in transformed our chaotic startup idea into a structured,
+              “ThePlatter.in transformed our chaotic startup idea into a structured,
               high-performing operation.”
             </p>
             <h4 className="mt-6 font-semibold">Rahul Verma</h4>

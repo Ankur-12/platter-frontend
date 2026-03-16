@@ -4,7 +4,7 @@ function WhyChooseUs() {
       <div className="max-w-6xl mx-auto px-6 text-center">
 
         <h2 className="text-4xl md:text-5xl font-serif">
-          Why <span className="text-gold">Platter.in</span>
+          Why <span className="text-gold">ThePlatter.in</span>
         </h2>
 
         <div className="mt-16 grid md:grid-cols-2 gap-12 text-left">

@@ -1,3 +1,9 @@
+import cafeInterior from "../assets/experience/Cafe_interior.jpg";
+import dish1 from "../assets/experience/Dish1.jpg";
+import dish2 from "../assets/experience/Dish2.jpg";
+// Ensure the existing 4th photo is also downloaded locally to wipe out the Unsplash payload
+import existingInterior from "../assets/experience/restaurant.jpg"; 
+
 function VisualShowcase() {
   return (
     <section className="py-20 bg-primaryDark">
@@ -9,27 +15,43 @@ function VisualShowcase() {
 
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
 
+          {/* Replaced Seaside Photo */}
           <img
-            src="https://images.unsplash.com/photo-1559339352-11d035aa65de"
-            alt="Restaurant interior"
+            src={cafeInterior}
+            alt="New Cafe Interior"
+            loading="lazy"
+            width="400"
+            height="300"
             className="rounded-2xl object-cover h-60 w-full"
           />
 
+          {/* Replaced Meat Dish 1 */}
           <img
-            src="https://images.unsplash.com/photo-1529042410759-befb1204b468"
-            alt="Food styling"
+            src={dish1}
+            alt="Platter Signature Dish 1"
+            loading="lazy"
+            width="400"
+            height="300"
             className="rounded-2xl object-cover h-60 w-full"
           />
 
+          {/* Replaced Meat Dish 2 */}
           <img
-            src="https://images.unsplash.com/photo-1504674900247-0877df9cc836"
-            alt="Fine dining dish"
+            src={dish2}
+            alt="Platter Signature Dish 2"
+            loading="lazy"
+            width="400"
+            height="300"
             className="rounded-2xl object-cover h-60 w-full"
           />
 
+          {/* The existing interior photo that remains (Now Local) */}
           <img
-            src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4"
+            src={existingInterior}
             alt="Restaurant ambience"
+            loading="lazy"
+            width="400"
+            height="300"
             className="rounded-2xl object-cover h-60 w-full"
           />
 
