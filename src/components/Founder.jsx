@@ -12,7 +12,7 @@ function Founder() {
           loading="lazy"
           width="500"
           height="600"
-          className="rounded-xl shadow-lg w-full h-[420px] object-cover sticky top-28"
+          className="rounded-xl shadow-lg w-full h-[420px] object-cover md:sticky md:top-28"
         />
 
         {/* Founder Content */}
