@@ -16,35 +16,24 @@ import WhatsappButton from "../components/WhatsappButton";
 function HomeMain() {
   return (
     <div>
-
       <Navbar />
 
-      <Hero />
-
-      <TrustBar />
-
-      <ProblemSection />
-
-      <FrameworkSection />
-
-      <VisualShowcase />
-
-      <CaseStudies />
-
-      <Founder />
-
-      <WhyChooseUs />
-
-      <Testimonials />
-
-      <FinalCTA />
-
-      <ContactForm />
+      <main>
+        <Hero />
+        <TrustBar />
+        <ProblemSection />
+        <FrameworkSection />
+        <VisualShowcase />
+        <CaseStudies />
+        <Founder />
+        <WhyChooseUs />
+        <Testimonials />
+        <FinalCTA />
+        <ContactForm />
+      </main>
 
       <Footer />
-
       <WhatsappButton />
-
     </div>
   );
 }
