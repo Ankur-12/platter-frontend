@@ -22,29 +22,29 @@ function Hero() {
           <div className="mt-8 flex gap-6">
             <a
               href="#contact"
-              className="bg-gold px-6 py-3 rounded-full font-medium"
+              className="bg-gold px-6 py-3 rounded-full font-medium text-black hover:bg-white transition"
             >
               Book Consultation
             </a>
             <a
               href="#portfolio"
-              className="border border-gold text-gold px-6 py-3 rounded-full"
+              className="border border-gold text-gold px-6 py-3 rounded-full hover:bg-gold hover:text-black transition"
             >
               View Case Studies
             </a>
           </div>
         </div>
 
-        {/* Hero Image */}
-        <img
-          src={startImage}
-          alt="Restaurant interior"
-          loading="eager"
-          fetchPriority="high"
-          width="600"
-          height="400"
-          className="rounded-xl shadow-lg w-full h-auto object-cover"
-        />
+        {/* Hero Image (NIKOS) - Made larger and framed */}
+        <div className="relative w-full">
+          <img
+            src={startImage}
+            alt="Nikos Restaurant Interior"
+            loading="eager"
+            fetchPriority="high"
+            className="rounded-3xl shadow-2xl ring-4 ring-gold/30 w-full h-[400px] md:h-[550px] object-cover"
+          />
+        </div>
 
       </div>
     </section>

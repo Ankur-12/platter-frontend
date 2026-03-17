@@ -1,19 +1,41 @@
-import founderImg from "../assets/founder/Founder6.JPG"; // Swap '6' for 1, 2, 3, etc. based on preference
+import founderImgMain from "../assets/founder/Founder6.JPG";
+// Import your two new images below! Change the numbers to match the files he wants.
+import founderImg2 from "../assets/founder/Founder1.JPG"; 
+import founderImg3 from "../assets/founder/Founder4.JPG";
 
 function Founder() {
   return (
     <section className="py-24 bg-cream">
       <div className="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-start">
 
-        {/* Founder Image */}
-        <img
-          src={founderImg}
-          alt="Keshav Arora - Founder"
-          loading="lazy"
-          width="500"
-          height="600"
-          className="rounded-xl shadow-lg w-full h-[420px] object-cover md:sticky md:top-28"
-        />
+        {/* Founder Images Collage */}
+        <div className="flex flex-col gap-6 md:sticky md:top-28">
+          
+          {/* Main Top Image */}
+          <img
+            src={founderImgMain}
+            alt="Keshav Arora - Founder"
+            loading="lazy"
+            className="rounded-2xl shadow-lg w-full h-[350px] md:h-[400px] object-cover"
+          />
+          
+          {/* Bottom Two Images (Side by Side) */}
+          <div className="grid grid-cols-2 gap-6">
+            <img
+              src={founderImg2}
+              alt="Keshav Arora Culinary"
+              loading="lazy"
+              className="rounded-2xl shadow-lg w-full h-[200px] md:h-[240px] object-cover"
+            />
+            <img
+              src={founderImg3}
+              alt="Keshav Arora Platter"
+              loading="lazy"
+              className="rounded-2xl shadow-lg w-full h-[200px] md:h-[240px] object-cover"
+            />
+          </div>
+
+        </div>
 
         {/* Founder Content */}
         <div>

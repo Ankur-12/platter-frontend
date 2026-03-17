@@ -4,7 +4,7 @@ function FrameworkSection() {
       <div className="max-w-7xl mx-auto px-6 text-center">
         
         <h2 className="text-4xl md:text-5xl font-serif">
-          The Platter <span className="text-gold">Framework</span>
+          ThePlatter.in <span className="text-gold">Framework</span>
         </h2>
 
         <p className="mt-6 text-gray-300 max-w-2xl mx-auto">
