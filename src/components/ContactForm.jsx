@@ -24,9 +24,9 @@ function ContactForm() {
     setStatus("loading");
 
     try {
-      const backendUrl =  "https://platter-backend-s7qj.onrender.com";
+      // const backendUrl =  "https://platter-backend-s7qj.onrender.com";
 
-      const response = await fetch(`${backendUrl}/api/contact`, {
+      const response = await fetch(`/api/contact`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
