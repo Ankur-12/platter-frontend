@@ -24,7 +24,7 @@ function ContactForm() {
     setStatus("loading");
 
     try {
-      const backendUrl = import.meta.env.VITE_BACKEND_URL || "http://localhost:5000";
+      const backendUrl =  "https://platter-backend-s7qj.onrender.com";
 
       const response = await fetch(`${backendUrl}/api/contact`, {
         method: "POST",
